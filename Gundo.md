@@ -1,7 +1,8 @@
 安装完成后可能会出现
 
-`GundoToggle the first time - "E117: Unknown function: gundo#GundoToggle`
 
+`GundoToggle the first time - "E117: Unknown function: gundo#GundoToggle`
+---
 `Gundo requires Vim to be compiled with Python 2.4+`
 ---
 在vimrc中增加如下
