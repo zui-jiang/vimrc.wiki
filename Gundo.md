@@ -1,3 +1,6 @@
+# USE
+https://sjl.bitbucket.io/gundo.vim/
+---
 安装完成后可能会出现
 
 
